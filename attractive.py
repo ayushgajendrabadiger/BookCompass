@@ -194,7 +194,6 @@ st.set_page_config(
     page_icon="📚",
     layout="wide"
 )
-
 def reader_notice(message):
     st.markdown(
         f"""
@@ -520,18 +519,6 @@ a { color: var(--sage-dark); }
 .stCheckbox label, .stRadio label { color: var(--ink); }
 [data-testid="stHeader"], [data-testid="stToolbar"] {
     background: var(--paper) !important;
-}
-/* Make Streamlit info boxes readable */
-[data-testid="stAlert"],
-[data-testid="stAlert"] [data-baseweb="notification"] {
-    background: #e7eee6 !important;
-    border: 1px solid #b8c7b7 !important;
-}
-
-[data-testid="stAlert"],
-[data-testid="stAlert"] * {
-    color: #293a32 !important;
-    -webkit-text-fill-color: #293a32 !important;
 }
 </style>
 """, unsafe_allow_html=True)
