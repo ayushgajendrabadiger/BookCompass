@@ -195,6 +195,22 @@ st.set_page_config(
     layout="wide"
 )
 
+def reader_notice(message):
+    st.markdown(
+        f"""
+        <div style="
+            background: #e7eee6;
+            color: #293a32;
+            border: 1px solid #b8c7b7;
+            border-radius: 13px;
+            padding: 16px;
+        ">
+            {message}
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
+
 # ==========================================
 # 2. CUSTOM DESIGN
 # ==========================================
