@@ -505,6 +505,16 @@ a { color: var(--sage-dark); }
 [data-testid="stHeader"], [data-testid="stToolbar"] {
     background: var(--paper) !important;
 }
+/* Make info boxes readable */
+[data-testid="stAlert"] {
+    background-color: #e7eee6 !important;
+    border: 1px solid #b8c7b7 !important;
+    color: #293a32 !important;
+}
+
+[data-testid="stAlert"] * {
+    color: #293a32 !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
